@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#F3EDE2">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Exvoto · joyas para ofrendar">
 <meta property="og:description" content="Joyas de plata que nacen de lo que traes. Para pedir, agradecer o reparar. Muy pronto.">
@@ -80,5 +81,8 @@
   <a class="ig" href="https://www.instagram.com/exvoto.co/" rel="noopener">@exvoto.co</a>
 </main>
 <footer>exvoto.com.co</footer>
+<script>
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js");
+</script>
 </body>
 </html>
