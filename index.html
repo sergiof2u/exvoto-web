@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exvoto · joyas para ofrendar</title>
+<meta name="description" content="Joyas de plata que nacen de lo que traes: un dibujo, un objeto, un recuerdo, una fecha. Para pedir, agradecer o reparar. Muy pronto.">
+<meta name="theme-color" content="#F3EDE2">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Exvoto · joyas para ofrendar">
+<meta property="og:description" content="Joyas de plata que nacen de lo que traes. Para pedir, agradecer o reparar. Muy pronto.">
+<meta property="og:url" content="https://exvoto.com.co/">
+<meta property="og:image" content="https://exvoto.com.co/assets/og-exvoto.jpg">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @font-face {
+    font-family: "EB Garamond";
+    src: url("assets/eb-garamond.woff") format("woff");
+    font-weight: 400 800;
+    font-display: swap;
+  }
+  :root {
+    --hueso: #F3EDE2;
+    --sepia: #3B2A1E;
+    --sepia-suave: #6B5544;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--hueso);
+    color: var(--sepia);
+    font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+    font-size: 1.2rem;
+    line-height: 1.55;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: safe center;
+    min-height: 100svh;
+    padding: 3rem 1.5rem 2rem;
+    text-align: center;
+  }
+  main { max-width: 30rem; display: flex; flex-direction: column; align-items: center; }
+  h1 { margin: 0 0 2.4rem; line-height: 0; }
+  h1 img { height: min(46svh, 26rem); width: auto; }
+  p { margin: 0 0 1.1rem; }
+  .lema { font-size: 1.3rem; }
+  .pronto {
+    margin-top: 1.2rem;
+    font-size: 0.95rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--sepia-suave);
+  }
+  .ig {
+    display: inline-block;
+    margin-top: 1.6rem;
+    padding: 0.7rem 1.6rem;
+    border: 1px solid var(--sepia);
+    border-radius: 999px;
+    color: var(--sepia);
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.04em;
+    transition: background 0.2s, color 0.2s;
+  }
+  .ig:hover, .ig:focus-visible { background: var(--sepia); color: var(--hueso); outline: none; }
+  footer { margin-top: 3rem; font-size: 0.85rem; color: var(--sepia-suave); letter-spacing: 0.06em; }
+</style>
+</head>
+<body>
+<main>
+  <h1><img src="assets/exvoto-logo.svg" alt="Exvoto, joyas para ofrendar" width="1954" height="3618"></h1>
+  <p class="lema">Joyas de plata que nacen de lo que traes: un dibujo, un objeto, un recuerdo, una fecha.</p>
+  <p>Para pedir, agradecer o reparar. Para llevarla tú o para darla a alguien que quieres.</p>
+  <p class="pronto">Te esperamos muy pronto</p>
+  <p>Mientras tanto, nos encuentras en Instagram.</p>
+  <a class="ig" href="https://www.instagram.com/exvoto.co/" rel="noopener">@exvoto.co</a>
+</main>
+<footer>exvoto.com.co</footer>
+</body>
+</html>
